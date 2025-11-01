@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Eguono Ejogbamu - Web Developer and Designer"
+    />
+    <title>Eguono Ejogbamu | Portfolio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-black text-white font-sans">
+    <!-- Navbar -->
+    <header
+      class="fixed w-full top-0 left-0 bg-black bg-opacity-70 backdrop-blur-lg z-50"
+    >
+      <nav
+        class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-2xl font-bold text-yellow-400">Eguono Ejogbamu</h1>
+        <ul class="flex space-x-6">
+          <li>
+            <a href="#about" class="hover:text-yellow-400 transition">About</a>
+          </li>
+          <li>
+            <a href="#projects" class="hover:text-yellow-400 transition"
+              >Projects</a
+            >
+          </li>
+          <li>
+            <a href="#contact" class="hover:text-yellow-400 transition"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      id="home"
+      class="h-screen flex flex-col justify-center items-center text-center px-6"
+    >
+      <h2 class="text-4xl md:text-6xl font-bold mb-4 fade-in">
+        Hi, I'm <span class="text-yellow-400">Eguono</span>
+      </h2>
+      <p class="text-lg md:text-2xl mb-6 fade-in-delay">
+        A Passionate Web Developer & Designer
+      </p>
+      <a
+        href="#projects"
+        class="bg-yellow-400 text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-500 transition"
+        >View My Projects</a
+      >
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 max-w-5xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-8 text-yellow-400">About Me</h3>
+      <p class="text-gray-300 leading-relaxed">
+        I’m a creative web developer with a strong focus on modern design, clean
+        code, and smooth user experience. I love building websites that are
+        visually stunning, responsive, and fast.
+      </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-900">
+      <div class="max-w-6xl mx-auto px-6">
+        <h3 class="text-3xl font-bold text-center mb-10 text-yellow-400">
+          Projects
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="project-card p-4 bg-black rounded-xl shadow-lg hover:scale-105 transition"
+          >
+            <img
+              src="https://source.unsplash.com/600x400/?website"
+              alt="Project 1"
+              class="rounded-lg mb-4"
+            />
+            <h4 class="text-xl font-semibold mb-2">Portfolio Website</h4>
+            <p class="text-gray-400">
+              A personal portfolio showcasing web design and development
+              projects.
+            </p>
+          </div>
+          <div
+            class="project-card p-4 bg-black rounded-xl shadow-lg hover:scale-105 transition"
+          >
+            <img
+              src="https://source.unsplash.com/600x400/?coding"
+              alt="Project 2"
+              class="rounded-lg mb-4"
+            />
+            <h4 class="text-xl font-semibold mb-2">E-commerce Store</h4>
+            <p class="text-gray-400">
+              An interactive online store with animations and responsive layout.
+            </p>
+          </div>
+          <div
+            class="project-card p-4 bg-black rounded-xl shadow-lg hover:scale-105 transition"
+          >
+            <img
+              src="https://source.unsplash.com/600x400/?app"
+              alt="Project 3"
+              class="rounded-lg mb-4"
+            />
+            <h4 class="text-xl font-semibold mb-2">Music Player</h4>
+            <p class="text-gray-400">
+              A JavaScript mini music player with transitions and theme toggle.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 text-center">
+      <h3 class="text-3xl font-bold mb-6 text-yellow-400">Get In Touch</h3>
+      <p class="text-gray-300 mb-8">
+        Have a project in mind or want to collaborate?
+      </p>
+      <a
+        href="mailto:eguonoejogbamu@example.com"
+        class="bg-yellow-400 text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-500 transition"
+        >Contact Me</a
+      >
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-6 text-center text-gray-500 border-t border-gray-700">
+      <p>&copy; 2025 Eguono Ejogbamu. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
